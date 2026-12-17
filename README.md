@@ -17,7 +17,7 @@ Opening `web/index.html` before setup runs the app in demo mode with sample data
 2. Turn off public sign-ups: Authentication → Sign In / Providers → turn off "Allow new users to sign up". You only need one account, yours.
 3. Create your user: Authentication → Users → Add user → Create new user. Tick "Auto confirm user". Copy the user's UID.
 4. SQL Editor → New query → paste all of `supabase/schema.sql` → Run.
-5. Open `supabase/seed.sql`, replace `YOUR-USER-UUID` with your UID, paste it into a new query and run it.
+5. Open `supabase/seed.sql` (gitignored, so your routine stays private), replace `YOUR-USER-UUID` with your UID, paste it into a new query and run it.
 6. Project Settings → API: copy the Project URL and the anon / public key. Never use the service_role key anywhere in this project.
 
 ### 2. GitHub Pages
