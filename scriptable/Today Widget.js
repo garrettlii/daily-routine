@@ -10,7 +10,7 @@
 // Then add a Scriptable widget (small, medium or large), choose this script,
 // and set "When Interacting" to "Run Script".
 
-const WEB_APP_URL = 'https://YOUR-GITHUB-USERNAME.github.io/daily-routine/'; // ← your GitHub Pages URL
+const WEB_APP_URL = 'https://garrettlii.github.io/daily-routine/'; // ← your GitHub Pages URL
 const RESET_HOUR = 4;
 const K = { url: 'today.supabaseUrl', key: 'today.anonKey', email: 'today.email', pw: 'today.password', session: 'today.session' };
 
